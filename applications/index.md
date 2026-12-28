@@ -263,6 +263,9 @@ title:  "Applications"
     Check the original release announcement here.
   * [**Jackbeat**](http://jackbeat.samalyse.org/)
     is an audio sequencer.
+  * [**KrasiBeats**](https://github.com/KrasimirKralev/krasibeats)
+    is a multitrack recorder and workstation for guitar and vocals that
+    scripts and AI agents can drive. It runs on PipeWire's JACK interface.
   * [**LinuxBand**](http://linuxband.org/)
     is a GUI front-end for MMA (Musical MIDI Accompaniment).
     Type in the chords, choose the groove and LinuxBand will play
